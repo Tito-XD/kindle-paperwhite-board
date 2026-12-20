@@ -1,0 +1,6 @@
+ADMIN_TOKEN=
+DEVICE_TOKEN=
+# Optional. Configure all three to enable Telegram.
+# TELEGRAM_BOT_TOKEN=
+# TELEGRAM_CHAT_ID=
+# TELEGRAM_WEBHOOK_SECRET=

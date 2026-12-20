@@ -1,0 +1,33 @@
+# Personal device data and downloaded third-party packages
+device-backups/
+downloads/
+staging/
+artifacts/
+
+# Runtime and build outputs
+dist/
+build/
+state/
+*.log
+.dev.vars
+.env
+.wrangler/
+node_modules/
+
+.DS_Store
+
+# Local settings, device credentials and generated Cloudflare types
+.env.*
+.dev.vars.*
+!.dev.vars.example
+cloud/wrangler.jsonc
+cloud/worker-configuration.d.ts
+cloud.env
+board.token
+kpw2_known_hosts
+*.pem
+*.key
+*.p12
+*.sqlite*
+__pycache__/
+*.py[cod]
